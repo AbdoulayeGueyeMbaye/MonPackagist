@@ -1,0 +1,16 @@
+{
+    "name": "abdoulaye-gueye-mbaye/test_packegist",
+    "description": "premier test",
+    "autoload": {
+        "psr-4": {
+            "AbdoulayeGueyeMbaye\\TestPackegist\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "AbdoulayeGueyeMbaye",
+            "email": "mbayeabdoulayegueye@gmail.com"
+        }
+    ],
+    "require": {}
+}
